@@ -1,0 +1,946 @@
+2025-12-01 10:34:55,232 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: Loading user properties from: C:\apache-jmeter-5.6.3\bin\user.properties
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: Loading system properties from: C:\apache-jmeter-5.6.3\bin\system.properties
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: Version 5.6.3
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: java.version=17.0.16
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: os.name=Windows 11
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: os.arch=amd64
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: os.version=10.0
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: file.encoding=Cp1252
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: java.awt.headless=true
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-12-01 10:34:55,264 INFO o.a.j.JMeter: Available Processors =12
+2025-12-01 10:34:55,276 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-12-01 10:34:55,276 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-12-01 10:34:55,276 INFO o.a.j.JMeter: JMeterHome=C:\apache-jmeter-5.6.3
+2025-12-01 10:34:55,276 INFO o.a.j.JMeter: user.dir  =C:\Users\alexa\Documentos\AGI\desafio-agi-performance
+2025-12-01 10:34:55,276 INFO o.a.j.JMeter: PWD       =C:\Users\alexa\Documentos\AGI\desafio-agi-performance
+2025-12-01 10:35:00,224 INFO o.a.j.JMeter: IP: 192.168.56.1 Name: Alexandra FullName: Alexandra
+2025-12-01 10:35:00,224 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\alexa\Documentos\AGI\desafio-agi-performance\results\load-html'
+2025-12-01 10:35:00,224 INFO o.a.j.s.FileServer: Default base='C:\Users\alexa\Documentos\AGI\desafio-agi-performance'
+2025-12-01 10:35:00,224 INFO o.a.j.s.FileServer: Set new base='C:\Users\alexa\Documentos\AGI\desafio-agi-performance'
+2025-12-01 10:35:00,382 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-12-01 10:35:00,400 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-12-01 10:35:00,400 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-12-01 10:35:00,404 INFO o.a.j.s.SaveService: Loading file: load-test.jmx
+2025-12-01 10:35:00,429 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2025-12-01 10:35:00,445 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-01 10:35:00,445 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-01 10:35:00,445 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-01 10:35:00,445 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-01 10:35:00,445 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-12-01 10:35:00,445 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-12-01 10:35:00,461 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-12-01 10:35:00,479 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-12-01 10:35:00,481 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: results/load-test.jtl
+2025-12-01 10:35:00,481 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2025-12-01 10:35:00,481 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-12-01 10:35:00,483 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-12-01 10:35:00,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-12-01 10:35:00,503 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-12-01 10:35:00,503 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-01 10:35:00,503 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-01 10:35:00,503 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-12-01 10:35:00,509 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-12-01 10:35:00,572 INFO o.a.j.JMeter: Running test (1764596100572)
+2025-12-01 10:35:00,597 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : TG_Load_250rps
+2025-12-01 10:35:00,597 INFO o.a.j.e.StandardJMeterEngine: Starting 250 threads for group TG_Load_250rps.
+2025-12-01 10:35:00,597 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-01 10:35:00,597 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=250 ramp-up=60 delayedStart=false
+2025-12-01 10:35:00,693 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-1
+2025-12-01 10:35:00,695 INFO o.a.j.s.FileServer: Stored: data/users.csv
+2025-12-01 10:35:00,711 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-12-01 10:35:00,711 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-12-01 10:35:00,737 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Alexandra
+2025-12-01 10:35:00,742 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-12-01 10:35:00,744 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-12-01 10:35:00,744 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-12-01 10:35:00,744 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-12-01 10:35:00,744 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-12-01 10:35:00,867 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-12-01 10:35:00,872 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-12-01 10:35:00,872 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-12-01 10:35:00,931 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-2
+2025-12-01 10:35:00,935 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2025-12-01 10:35:00,938 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-12-01 10:35:00,938 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-12-01 10:35:01,164 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-3
+2025-12-01 10:35:01,401 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-4
+2025-12-01 10:35:01,527 INFO o.a.j.r.Summariser: summary +      1 in 00:00:01 =    1.0/s Avg:   593 Min:   593 Max:   593 Err:     0 (0.00%) Active: 4 Started: 4 Finished: 0
+2025-12-01 10:35:01,642 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-5
+2025-12-01 10:35:01,881 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-6
+2025-12-01 10:35:02,118 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-7
+2025-12-01 10:35:02,361 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-8
+2025-12-01 10:35:02,601 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-9
+2025-12-01 10:35:02,838 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-10
+2025-12-01 10:35:03,078 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-11
+2025-12-01 10:35:03,317 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-12
+2025-12-01 10:35:03,557 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-13
+2025-12-01 10:35:03,797 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-14
+2025-12-01 10:35:04,037 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-15
+2025-12-01 10:35:04,279 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-16
+2025-12-01 10:35:04,514 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-17
+2025-12-01 10:35:04,755 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-18
+2025-12-01 10:35:04,994 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-19
+2025-12-01 10:35:05,234 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-20
+2025-12-01 10:35:05,472 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-21
+2025-12-01 10:35:05,714 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-22
+2025-12-01 10:35:05,949 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-23
+2025-12-01 10:35:06,190 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-24
+2025-12-01 10:35:06,427 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-25
+2025-12-01 10:35:06,670 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-26
+2025-12-01 10:35:06,907 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-27
+2025-12-01 10:35:07,146 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-28
+2025-12-01 10:35:07,389 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-29
+2025-12-01 10:35:07,624 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-30
+2025-12-01 10:35:07,865 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-31
+2025-12-01 10:35:08,107 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-32
+2025-12-01 10:35:08,347 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-33
+2025-12-01 10:35:08,587 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-34
+2025-12-01 10:35:08,829 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-35
+2025-12-01 10:35:09,065 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-36
+2025-12-01 10:35:09,309 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-37
+2025-12-01 10:35:09,549 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-38
+2025-12-01 10:35:09,784 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-39
+2025-12-01 10:35:10,026 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-40
+2025-12-01 10:35:10,266 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-41
+2025-12-01 10:35:10,502 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-42
+2025-12-01 10:35:10,756 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-43
+2025-12-01 10:35:10,985 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-44
+2025-12-01 10:35:11,223 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-45
+2025-12-01 10:35:11,465 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-46
+2025-12-01 10:35:11,702 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-47
+2025-12-01 10:35:11,943 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-48
+2025-12-01 10:35:12,184 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-49
+2025-12-01 10:35:12,430 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-50
+2025-12-01 10:35:12,659 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-51
+2025-12-01 10:35:12,903 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-52
+2025-12-01 10:35:13,139 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-53
+2025-12-01 10:35:13,392 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-54
+2025-12-01 10:35:13,618 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-55
+2025-12-01 10:35:13,861 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-56
+2025-12-01 10:35:14,102 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-57
+2025-12-01 10:35:14,336 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-58
+2025-12-01 10:35:14,581 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-59
+2025-12-01 10:35:14,816 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-60
+2025-12-01 10:35:15,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-61
+2025-12-01 10:35:15,308 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-62
+2025-12-01 10:35:15,546 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-63
+2025-12-01 10:35:15,776 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-64
+2025-12-01 10:35:16,023 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-65
+2025-12-01 10:35:16,261 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-66
+2025-12-01 10:35:16,494 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-67
+2025-12-01 10:35:16,733 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-68
+2025-12-01 10:35:16,979 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-69
+2025-12-01 10:35:17,229 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-70
+2025-12-01 10:35:17,465 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-71
+2025-12-01 10:35:17,699 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-72
+2025-12-01 10:35:17,935 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-73
+2025-12-01 10:35:18,183 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-74
+2025-12-01 10:35:18,433 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-75
+2025-12-01 10:35:18,659 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-76
+2025-12-01 10:35:18,896 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-77
+2025-12-01 10:35:19,136 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-78
+2025-12-01 10:35:19,387 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-79
+2025-12-01 10:35:19,636 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-80
+2025-12-01 10:35:19,855 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-81
+2025-12-01 10:35:20,090 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-82
+2025-12-01 10:35:20,340 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-83
+2025-12-01 10:35:20,574 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-84
+2025-12-01 10:35:20,824 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-85
+2025-12-01 10:35:21,059 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-86
+2025-12-01 10:35:21,311 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-87
+2025-12-01 10:35:21,544 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-88
+2025-12-01 10:35:21,778 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-89
+2025-12-01 10:35:22,027 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-90
+2025-12-01 10:35:22,246 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-91
+2025-12-01 10:35:22,487 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-92
+2025-12-01 10:35:22,731 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-93
+2025-12-01 10:35:22,973 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-94
+2025-12-01 10:35:23,214 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-95
+2025-12-01 10:35:23,453 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-96
+2025-12-01 10:35:23,698 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-97
+2025-12-01 10:35:23,933 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-98
+2025-12-01 10:35:24,182 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-99
+2025-12-01 10:35:24,417 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-100
+2025-12-01 10:35:24,653 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-101
+2025-12-01 10:35:24,887 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-102
+2025-12-01 10:35:25,122 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-103
+2025-12-01 10:35:25,387 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-104
+2025-12-01 10:35:25,605 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-105
+2025-12-01 10:35:25,855 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-106
+2025-12-01 10:35:26,088 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-107
+2025-12-01 10:35:26,325 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-108
+2025-12-01 10:35:26,589 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-109
+2025-12-01 10:35:26,809 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-110
+2025-12-01 10:35:27,043 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-111
+2025-12-01 10:35:27,294 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-112
+2025-12-01 10:35:27,528 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-113
+2025-12-01 10:35:27,762 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-114
+2025-12-01 10:35:28,011 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-115
+2025-12-01 10:35:28,245 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-116
+2025-12-01 10:35:28,481 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-117
+2025-12-01 10:35:28,719 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-118
+2025-12-01 10:35:28,965 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-119
+2025-12-01 10:35:29,199 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-120
+2025-12-01 10:35:29,449 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-121
+2025-12-01 10:35:29,683 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-122
+2025-12-01 10:35:29,917 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-123
+2025-12-01 10:35:30,013 INFO o.a.j.r.Summariser: summary +   2758 in 00:00:28 =   96.8/s Avg:   626 Min:   239 Max:  4608 Err:     0 (0.00%) Active: 123 Started: 123 Finished: 0
+2025-12-01 10:35:30,013 INFO o.a.j.r.Summariser: summary =   2759 in 00:00:29 =   93.7/s Avg:   626 Min:   239 Max:  4608 Err:     0 (0.00%)
+2025-12-01 10:35:30,152 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-124
+2025-12-01 10:35:30,389 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-125
+2025-12-01 10:35:30,636 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-126
+2025-12-01 10:35:30,871 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-127
+2025-12-01 10:35:31,121 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-128
+2025-12-01 10:35:31,356 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-129
+2025-12-01 10:35:31,590 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-130
+2025-12-01 10:35:31,840 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-131
+2025-12-01 10:35:32,074 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-132
+2025-12-01 10:35:32,308 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-133
+2025-12-01 10:35:32,544 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-134
+2025-12-01 10:35:32,793 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-135
+2025-12-01 10:35:33,042 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-136
+2025-12-01 10:35:33,263 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-137
+2025-12-01 10:35:33,505 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-138
+2025-12-01 10:35:33,747 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-139
+2025-12-01 10:35:33,981 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-140
+2025-12-01 10:35:34,246 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-141
+2025-12-01 10:35:34,464 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-142
+2025-12-01 10:35:34,714 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-143
+2025-12-01 10:35:34,948 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-144
+2025-12-01 10:35:35,184 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-145
+2025-12-01 10:35:35,419 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-146
+2025-12-01 10:35:35,668 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-147
+2025-12-01 10:35:35,902 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-148
+2025-12-01 10:35:36,141 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-149
+2025-12-01 10:35:36,388 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-150
+2025-12-01 10:35:36,622 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-151
+2025-12-01 10:35:36,871 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-152
+2025-12-01 10:35:37,105 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-153
+2025-12-01 10:35:37,339 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-154
+2025-12-01 10:35:37,576 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-155
+2025-12-01 10:35:37,824 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-156
+2025-12-01 10:35:38,058 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-157
+2025-12-01 10:35:38,306 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-158
+2025-12-01 10:35:38,541 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-159
+2025-12-01 10:35:38,782 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-160
+2025-12-01 10:35:39,020 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-161
+2025-12-01 10:35:39,257 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-162
+2025-12-01 10:35:39,494 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-163
+2025-12-01 10:35:39,729 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-164
+2025-12-01 10:35:39,980 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-165
+2025-12-01 10:35:40,216 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-166
+2025-12-01 10:35:40,450 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-167
+2025-12-01 10:35:40,696 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-168
+2025-12-01 10:35:40,933 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-169
+2025-12-01 10:35:41,168 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-170
+2025-12-01 10:35:41,417 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-171
+2025-12-01 10:35:41,652 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-172
+2025-12-01 10:35:41,888 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-173
+2025-12-01 10:35:42,127 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-174
+2025-12-01 10:35:42,374 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-175
+2025-12-01 10:35:42,610 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-176
+2025-12-01 10:35:42,847 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-177
+2025-12-01 10:35:43,092 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-178
+2025-12-01 10:35:43,339 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-179
+2025-12-01 10:35:43,566 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-180
+2025-12-01 10:35:43,804 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-181
+2025-12-01 10:35:44,040 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-182
+2025-12-01 10:35:44,280 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-183
+2025-12-01 10:35:44,519 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-184
+2025-12-01 10:35:44,767 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-185
+2025-12-01 10:35:45,002 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-186
+2025-12-01 10:35:45,237 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-187
+2025-12-01 10:35:45,478 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-188
+2025-12-01 10:35:45,718 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-189
+2025-12-01 10:35:45,959 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-190
+2025-12-01 10:35:46,201 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-191
+2025-12-01 10:35:46,438 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-192
+2025-12-01 10:35:46,679 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-193
+2025-12-01 10:35:46,919 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-194
+2025-12-01 10:35:47,159 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-195
+2025-12-01 10:35:47,399 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-196
+2025-12-01 10:35:47,638 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-197
+2025-12-01 10:35:47,879 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-198
+2025-12-01 10:35:48,119 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-199
+2025-12-01 10:35:48,359 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-200
+2025-12-01 10:35:48,598 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-201
+2025-12-01 10:35:48,838 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-202
+2025-12-01 10:35:49,078 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-203
+2025-12-01 10:35:49,318 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-204
+2025-12-01 10:35:49,558 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-205
+2025-12-01 10:35:49,798 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-206
+2025-12-01 10:35:50,038 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-207
+2025-12-01 10:35:50,279 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-208
+2025-12-01 10:35:50,518 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-209
+2025-12-01 10:35:50,758 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-210
+2025-12-01 10:35:50,997 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-211
+2025-12-01 10:35:51,241 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-212
+2025-12-01 10:35:51,478 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-213
+2025-12-01 10:35:51,717 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-214
+2025-12-01 10:35:51,959 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-215
+2025-12-01 10:35:52,197 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-216
+2025-12-01 10:35:52,439 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-217
+2025-12-01 10:35:52,679 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-218
+2025-12-01 10:35:52,917 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-219
+2025-12-01 10:35:53,158 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-220
+2025-12-01 10:35:53,399 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-221
+2025-12-01 10:35:53,637 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-222
+2025-12-01 10:35:53,878 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-223
+2025-12-01 10:35:54,119 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-224
+2025-12-01 10:35:54,358 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-225
+2025-12-01 10:35:54,599 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-226
+2025-12-01 10:35:54,839 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-227
+2025-12-01 10:35:55,088 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-228
+2025-12-01 10:35:55,324 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-229
+2025-12-01 10:35:55,572 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-230
+2025-12-01 10:35:55,798 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-231
+2025-12-01 10:35:56,050 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-232
+2025-12-01 10:35:56,278 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-233
+2025-12-01 10:35:56,517 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-234
+2025-12-01 10:35:56,758 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-235
+2025-12-01 10:35:56,999 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-236
+2025-12-01 10:35:57,238 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-237
+2025-12-01 10:35:57,479 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-238
+2025-12-01 10:35:57,718 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-239
+2025-12-01 10:35:57,958 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-240
+2025-12-01 10:35:58,198 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-241
+2025-12-01 10:35:58,437 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-242
+2025-12-01 10:35:58,678 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-243
+2025-12-01 10:35:58,918 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-244
+2025-12-01 10:35:59,157 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-245
+2025-12-01 10:35:59,398 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-246
+2025-12-01 10:35:59,638 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-247
+2025-12-01 10:35:59,888 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-248
+2025-12-01 10:36:00,011 INFO o.a.j.r.Summariser: summary +   6033 in 00:00:30 =  201.1/s Avg:   863 Min:   224 Max:  8032 Err:     0 (0.00%) Active: 248 Started: 248 Finished: 0
+2025-12-01 10:36:00,011 INFO o.a.j.r.Summariser: summary =   8792 in 00:00:59 =  147.9/s Avg:   789 Min:   224 Max:  8032 Err:     0 (0.00%)
+2025-12-01 10:36:00,118 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-249
+2025-12-01 10:36:00,361 INFO o.a.j.t.JMeterThread: Thread started: TG_Load_250rps 1-250
+2025-12-01 10:36:30,002 INFO o.a.j.r.Summariser: summary +   6661 in 00:00:30 =  222.1/s Avg:  1082 Min:   177 Max: 10509 Err:     2 (0.03%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:36:30,003 INFO o.a.j.r.Summariser: summary =  15453 in 00:01:29 =  172.8/s Avg:   915 Min:   177 Max: 10509 Err:     2 (0.01%)
+2025-12-01 10:37:00,003 INFO o.a.j.r.Summariser: summary +   6711 in 00:00:30 =  223.7/s Avg:  1175 Min:   156 Max: 11398 Err:    81 (1.21%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:37:00,003 INFO o.a.j.r.Summariser: summary =  22164 in 00:01:59 =  185.6/s Avg:   994 Min:   156 Max: 11398 Err:    83 (0.37%)
+2025-12-01 10:37:30,014 INFO o.a.j.r.Summariser: summary +   6492 in 00:00:30 =  216.3/s Avg:  1159 Min:   155 Max:  7697 Err:    91 (1.40%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:37:30,014 INFO o.a.j.r.Summariser: summary =  28656 in 00:02:29 =  191.8/s Avg:  1031 Min:   155 Max: 11398 Err:   174 (0.61%)
+2025-12-01 10:38:00,016 INFO o.a.j.r.Summariser: summary +   6466 in 00:00:30 =  215.5/s Avg:  1157 Min:   155 Max:  5287 Err:    87 (1.35%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:38:00,018 INFO o.a.j.r.Summariser: summary =  35122 in 00:02:59 =  195.7/s Avg:  1055 Min:   155 Max: 11398 Err:   261 (0.74%)
+2025-12-01 10:38:30,005 INFO o.a.j.r.Summariser: summary +   6392 in 00:00:30 =  213.1/s Avg:  1164 Min:   154 Max:  5709 Err:    54 (0.84%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:38:30,006 INFO o.a.j.r.Summariser: summary =  41514 in 00:03:29 =  198.2/s Avg:  1071 Min:   154 Max: 11398 Err:   315 (0.76%)
+2025-12-01 10:39:00,003 INFO o.a.j.r.Summariser: summary +   6589 in 00:00:30 =  219.7/s Avg:  1109 Min:   156 Max: 10404 Err:    40 (0.61%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:39:00,003 INFO o.a.j.r.Summariser: summary =  48103 in 00:03:59 =  200.9/s Avg:  1077 Min:   154 Max: 11398 Err:   355 (0.74%)
+2025-12-01 10:39:30,012 INFO o.a.j.r.Summariser: summary +   6756 in 00:00:30 =  225.1/s Avg:  1125 Min:   155 Max: 10458 Err:    51 (0.75%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:39:30,012 INFO o.a.j.r.Summariser: summary =  54859 in 00:04:29 =  203.6/s Avg:  1082 Min:   154 Max: 11398 Err:   406 (0.74%)
+2025-12-01 10:40:00,007 INFO o.a.j.r.Summariser: summary +   6859 in 00:00:30 =  228.7/s Avg:  1091 Min:   156 Max:  9523 Err:    38 (0.55%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:40:00,007 INFO o.a.j.r.Summariser: summary =  61718 in 00:04:59 =  206.1/s Avg:  1083 Min:   154 Max: 11398 Err:   444 (0.72%)
+2025-12-01 10:40:30,005 INFO o.a.j.r.Summariser: summary +   6866 in 00:00:30 =  228.9/s Avg:  1082 Min:   157 Max: 10138 Err:    39 (0.57%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:40:30,005 INFO o.a.j.r.Summariser: summary =  68584 in 00:05:29 =  208.2/s Avg:  1083 Min:   154 Max: 11398 Err:   483 (0.70%)
+2025-12-01 10:41:00,012 INFO o.a.j.r.Summariser: summary +   6842 in 00:00:30 =  228.0/s Avg:  1098 Min:   156 Max: 10331 Err:    22 (0.32%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:41:00,012 INFO o.a.j.r.Summariser: summary =  75426 in 00:05:59 =  209.8/s Avg:  1085 Min:   154 Max: 11398 Err:   505 (0.67%)
+2025-12-01 10:41:30,005 INFO o.a.j.r.Summariser: summary +   6829 in 00:00:30 =  227.7/s Avg:  1091 Min:   157 Max: 10702 Err:    41 (0.60%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:41:30,005 INFO o.a.j.r.Summariser: summary =  82255 in 00:06:29 =  211.2/s Avg:  1085 Min:   154 Max: 11398 Err:   546 (0.66%)
+2025-12-01 10:42:00,008 INFO o.a.j.r.Summariser: summary +   6851 in 00:00:30 =  228.3/s Avg:  1137 Min:   156 Max: 10423 Err:    58 (0.85%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:42:00,008 INFO o.a.j.r.Summariser: summary =  89106 in 00:06:59 =  212.4/s Avg:  1089 Min:   154 Max: 11398 Err:   604 (0.68%)
+2025-12-01 10:42:30,004 INFO o.a.j.r.Summariser: summary +   6746 in 00:00:30 =  224.9/s Avg:  1097 Min:   155 Max:  7492 Err:    45 (0.67%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:42:30,005 INFO o.a.j.r.Summariser: summary =  95852 in 00:07:29 =  213.3/s Avg:  1090 Min:   154 Max: 11398 Err:   649 (0.68%)
+2025-12-01 10:43:00,008 INFO o.a.j.r.Summariser: summary +   6949 in 00:00:30 =  231.6/s Avg:  1085 Min:   156 Max:  7953 Err:    29 (0.42%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:43:00,008 INFO o.a.j.r.Summariser: summary = 102801 in 00:07:59 =  214.4/s Avg:  1089 Min:   154 Max: 11398 Err:   678 (0.66%)
+2025-12-01 10:43:30,009 INFO o.a.j.r.Summariser: summary +   6864 in 00:00:30 =  228.8/s Avg:  1059 Min:   158 Max:  8695 Err:     4 (0.06%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:43:30,009 INFO o.a.j.r.Summariser: summary = 109665 in 00:08:29 =  215.3/s Avg:  1087 Min:   154 Max: 11398 Err:   682 (0.62%)
+2025-12-01 10:44:00,008 INFO o.a.j.r.Summariser: summary +   6990 in 00:00:30 =  233.0/s Avg:  1066 Min:   156 Max: 10558 Err:    35 (0.50%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:44:00,008 INFO o.a.j.r.Summariser: summary = 116655 in 00:08:59 =  216.3/s Avg:  1086 Min:   154 Max: 11398 Err:   717 (0.61%)
+2025-12-01 10:44:30,010 INFO o.a.j.r.Summariser: summary +   6594 in 00:00:30 =  219.8/s Avg:  1161 Min:   153 Max: 10321 Err:    61 (0.93%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:44:30,010 INFO o.a.j.r.Summariser: summary = 123249 in 00:09:29 =  216.4/s Avg:  1090 Min:   153 Max: 11398 Err:   778 (0.63%)
+2025-12-01 10:45:00,012 INFO o.a.j.r.Summariser: summary +   6334 in 00:00:30 =  211.1/s Avg:  1199 Min:   155 Max:  9205 Err:    69 (1.09%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:45:00,012 INFO o.a.j.r.Summariser: summary = 129583 in 00:09:59 =  216.2/s Avg:  1095 Min:   153 Max: 11398 Err:   847 (0.65%)
+2025-12-01 10:45:30,004 INFO o.a.j.r.Summariser: summary +   6241 in 00:00:30 =  208.1/s Avg:  1195 Min:   156 Max: 10115 Err:    66 (1.06%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:45:30,005 INFO o.a.j.r.Summariser: summary = 135824 in 00:10:29 =  215.8/s Avg:  1100 Min:   153 Max: 11398 Err:   913 (0.67%)
+2025-12-01 10:46:00,000 INFO o.a.j.r.Summariser: summary +   6466 in 00:00:30 =  215.6/s Avg:  1142 Min:   155 Max:  8033 Err:    55 (0.85%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:46:00,000 INFO o.a.j.r.Summariser: summary = 142290 in 00:10:59 =  215.8/s Avg:  1102 Min:   153 Max: 11398 Err:   968 (0.68%)
+2025-12-01 10:46:30,004 INFO o.a.j.r.Summariser: summary +   6358 in 00:00:30 =  211.9/s Avg:  1162 Min:   155 Max: 10416 Err:    53 (0.83%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:46:30,005 INFO o.a.j.r.Summariser: summary = 148648 in 00:11:29 =  215.6/s Avg:  1105 Min:   153 Max: 11398 Err:  1021 (0.69%)
+2025-12-01 10:47:00,004 INFO o.a.j.r.Summariser: summary +   6505 in 00:00:30 =  216.8/s Avg:  1177 Min:   155 Max: 10626 Err:    91 (1.40%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:47:00,007 INFO o.a.j.r.Summariser: summary = 155153 in 00:11:59 =  215.7/s Avg:  1108 Min:   153 Max: 11398 Err:  1112 (0.72%)
+2025-12-01 10:47:30,005 INFO o.a.j.r.Summariser: summary +   6439 in 00:00:30 =  214.6/s Avg:  1157 Min:   155 Max:  9676 Err:    90 (1.40%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:47:30,005 INFO o.a.j.r.Summariser: summary = 161592 in 00:12:29 =  215.6/s Avg:  1110 Min:   153 Max: 11398 Err:  1202 (0.74%)
+2025-12-01 10:48:00,001 INFO o.a.j.r.Summariser: summary +   6451 in 00:00:30 =  215.1/s Avg:  1180 Min:   155 Max:  8392 Err:    75 (1.16%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:48:00,002 INFO o.a.j.r.Summariser: summary = 168043 in 00:12:59 =  215.6/s Avg:  1112 Min:   153 Max: 11398 Err:  1277 (0.76%)
+2025-12-01 10:48:30,011 INFO o.a.j.r.Summariser: summary +   6203 in 00:00:30 =  206.7/s Avg:  1201 Min:   155 Max:  8223 Err:    63 (1.02%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:48:30,011 INFO o.a.j.r.Summariser: summary = 174246 in 00:13:29 =  215.3/s Avg:  1115 Min:   153 Max: 11398 Err:  1340 (0.77%)
+2025-12-01 10:49:00,008 INFO o.a.j.r.Summariser: summary +   6516 in 00:00:30 =  217.2/s Avg:  1158 Min:   154 Max:  7718 Err:    57 (0.87%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:49:00,008 INFO o.a.j.r.Summariser: summary = 180762 in 00:13:59 =  215.3/s Avg:  1117 Min:   153 Max: 11398 Err:  1397 (0.77%)
+2025-12-01 10:49:30,024 INFO o.a.j.r.Summariser: summary +   6638 in 00:00:30 =  221.1/s Avg:  1144 Min:   154 Max:  5977 Err:    55 (0.83%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:49:30,024 INFO o.a.j.r.Summariser: summary = 187400 in 00:14:29 =  215.5/s Avg:  1118 Min:   153 Max: 11398 Err:  1452 (0.77%)
+2025-12-01 10:50:00,012 INFO o.a.j.r.Summariser: summary +   6798 in 00:00:30 =  226.7/s Avg:  1083 Min:   155 Max:  7367 Err:    48 (0.71%) Active: 250 Started: 250 Finished: 0
+2025-12-01 10:50:00,012 INFO o.a.j.r.Summariser: summary = 194198 in 00:14:59 =  215.9/s Avg:  1117 Min:   153 Max: 11398 Err:  1500 (0.77%)
+2025-12-01 10:50:00,637 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-66
+2025-12-01 10:50:00,637 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-14
+2025-12-01 10:50:00,637 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-66
+2025-12-01 10:50:00,637 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-14
+2025-12-01 10:50:00,653 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-25
+2025-12-01 10:50:00,653 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-25
+2025-12-01 10:50:00,653 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-32
+2025-12-01 10:50:00,653 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-32
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-81
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-175
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-175
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-170
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-170
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-81
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-88
+2025-12-01 10:50:00,690 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-88
+2025-12-01 10:50:00,691 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-131
+2025-12-01 10:50:00,691 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-114
+2025-12-01 10:50:00,691 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-131
+2025-12-01 10:50:00,691 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-114
+2025-12-01 10:50:00,691 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-119
+2025-12-01 10:50:00,691 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-119
+2025-12-01 10:50:00,705 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-65
+2025-12-01 10:50:00,705 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-65
+2025-12-01 10:50:00,713 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-83
+2025-12-01 10:50:00,713 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-83
+2025-12-01 10:50:00,723 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-165
+2025-12-01 10:50:00,723 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-165
+2025-12-01 10:50:00,727 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-109
+2025-12-01 10:50:00,727 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-109
+2025-12-01 10:50:00,732 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-33
+2025-12-01 10:50:00,732 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-33
+2025-12-01 10:50:00,742 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-181
+2025-12-01 10:50:00,742 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-181
+2025-12-01 10:50:00,753 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-248
+2025-12-01 10:50:00,753 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-248
+2025-12-01 10:50:00,767 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-57
+2025-12-01 10:50:00,767 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-57
+2025-12-01 10:50:00,770 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-51
+2025-12-01 10:50:00,770 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-51
+2025-12-01 10:50:00,770 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-13
+2025-12-01 10:50:00,770 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-13
+2025-12-01 10:50:00,771 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-194
+2025-12-01 10:50:00,771 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-21
+2025-12-01 10:50:00,771 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-194
+2025-12-01 10:50:00,771 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-21
+2025-12-01 10:50:00,771 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-153
+2025-12-01 10:50:00,771 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-153
+2025-12-01 10:50:00,781 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-166
+2025-12-01 10:50:00,782 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-166
+2025-12-01 10:50:00,785 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-186
+2025-12-01 10:50:00,785 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-186
+2025-12-01 10:50:00,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-154
+2025-12-01 10:50:00,788 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-154
+2025-12-01 10:50:00,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-48
+2025-12-01 10:50:00,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-38
+2025-12-01 10:50:00,791 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-48
+2025-12-01 10:50:00,791 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-38
+2025-12-01 10:50:00,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-129
+2025-12-01 10:50:00,791 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-129
+2025-12-01 10:50:00,807 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-86
+2025-12-01 10:50:00,807 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-250
+2025-12-01 10:50:00,807 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-162
+2025-12-01 10:50:00,807 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-250
+2025-12-01 10:50:00,807 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-86
+2025-12-01 10:50:00,807 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-162
+2025-12-01 10:50:00,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-216
+2025-12-01 10:50:00,824 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-216
+2025-12-01 10:50:00,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-140
+2025-12-01 10:50:00,834 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-140
+2025-12-01 10:50:00,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-169
+2025-12-01 10:50:00,834 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-169
+2025-12-01 10:50:00,837 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-63
+2025-12-01 10:50:00,837 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-63
+2025-12-01 10:50:00,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-245
+2025-12-01 10:50:00,838 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-245
+2025-12-01 10:50:00,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-69
+2025-12-01 10:50:00,845 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-69
+2025-12-01 10:50:00,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-108
+2025-12-01 10:50:00,857 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-108
+2025-12-01 10:50:00,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-59
+2025-12-01 10:50:00,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-208
+2025-12-01 10:50:00,867 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-59
+2025-12-01 10:50:00,867 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-208
+2025-12-01 10:50:00,873 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-138
+2025-12-01 10:50:00,873 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-138
+2025-12-01 10:50:00,889 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-198
+2025-12-01 10:50:00,889 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-198
+2025-12-01 10:50:00,889 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-197
+2025-12-01 10:50:00,895 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-197
+2025-12-01 10:50:00,902 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-101
+2025-12-01 10:50:00,902 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-101
+2025-12-01 10:50:00,903 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-105
+2025-12-01 10:50:00,903 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-105
+2025-12-01 10:50:00,909 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-52
+2025-12-01 10:50:00,909 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-52
+2025-12-01 10:50:00,910 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-223
+2025-12-01 10:50:00,910 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-223
+2025-12-01 10:50:00,926 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-133
+2025-12-01 10:50:00,926 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-133
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-70
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-93
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-158
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-70
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-158
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-93
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-36
+2025-12-01 10:50:00,934 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-36
+2025-12-01 10:50:00,939 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-84
+2025-12-01 10:50:00,939 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-84
+2025-12-01 10:50:00,941 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-241
+2025-12-01 10:50:00,941 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-241
+2025-12-01 10:50:00,943 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-26
+2025-12-01 10:50:00,943 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-82
+2025-12-01 10:50:00,943 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-26
+2025-12-01 10:50:00,943 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-82
+2025-12-01 10:50:00,952 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-137
+2025-12-01 10:50:00,952 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-137
+2025-12-01 10:50:00,958 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-182
+2025-12-01 10:50:00,958 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-182
+2025-12-01 10:50:00,966 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-80
+2025-12-01 10:50:00,966 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-80
+2025-12-01 10:50:00,974 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-17
+2025-12-01 10:50:00,974 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-17
+2025-12-01 10:50:00,977 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-3
+2025-12-01 10:50:00,978 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-3
+2025-12-01 10:50:00,980 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-220
+2025-12-01 10:50:00,980 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-220
+2025-12-01 10:50:00,987 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-5
+2025-12-01 10:50:00,988 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-5
+2025-12-01 10:50:01,010 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-236
+2025-12-01 10:50:01,010 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-29
+2025-12-01 10:50:01,010 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-72
+2025-12-01 10:50:01,010 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-236
+2025-12-01 10:50:01,010 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-72
+2025-12-01 10:50:01,013 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-29
+2025-12-01 10:50:01,027 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-247
+2025-12-01 10:50:01,027 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-247
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-141
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-147
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-23
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-74
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-147
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-141
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-74
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-23
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-61
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-61
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-134
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-134
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-7
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-7
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-15
+2025-12-01 10:50:01,043 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-15
+2025-12-01 10:50:01,059 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-161
+2025-12-01 10:50:01,059 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-161
+2025-12-01 10:50:01,059 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-233
+2025-12-01 10:50:01,059 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-233
+2025-12-01 10:50:01,059 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-55
+2025-12-01 10:50:01,059 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-55
+2025-12-01 10:50:01,075 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-104
+2025-12-01 10:50:01,075 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-104
+2025-12-01 10:50:01,075 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-189
+2025-12-01 10:50:01,075 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-189
+2025-12-01 10:50:01,080 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-221
+2025-12-01 10:50:01,080 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-221
+2025-12-01 10:50:01,082 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-126
+2025-12-01 10:50:01,082 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-126
+2025-12-01 10:50:01,114 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-202
+2025-12-01 10:50:01,114 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-142
+2025-12-01 10:50:01,114 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-202
+2025-12-01 10:50:01,114 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-142
+2025-12-01 10:50:01,121 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-235
+2025-12-01 10:50:01,121 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-235
+2025-12-01 10:50:01,130 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-62
+2025-12-01 10:50:01,130 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-62
+2025-12-01 10:50:01,133 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-79
+2025-12-01 10:50:01,133 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-79
+2025-12-01 10:50:01,141 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-215
+2025-12-01 10:50:01,141 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-124
+2025-12-01 10:50:01,141 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-215
+2025-12-01 10:50:01,141 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-124
+2025-12-01 10:50:01,144 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-19
+2025-12-01 10:50:01,144 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-19
+2025-12-01 10:50:01,145 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-60
+2025-12-01 10:50:01,145 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-60
+2025-12-01 10:50:01,153 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-213
+2025-12-01 10:50:01,154 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-213
+2025-12-01 10:50:01,160 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-89
+2025-12-01 10:50:01,160 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-89
+2025-12-01 10:50:01,176 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-94
+2025-12-01 10:50:01,176 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-94
+2025-12-01 10:50:01,176 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-195
+2025-12-01 10:50:01,176 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-195
+2025-12-01 10:50:01,176 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-148
+2025-12-01 10:50:01,176 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-148
+2025-12-01 10:50:01,201 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-113
+2025-12-01 10:50:01,202 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-113
+2025-12-01 10:50:01,217 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-99
+2025-12-01 10:50:01,217 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-99
+2025-12-01 10:50:01,219 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-58
+2025-12-01 10:50:01,219 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-58
+2025-12-01 10:50:01,227 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-10
+2025-12-01 10:50:01,227 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-46
+2025-12-01 10:50:01,227 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-10
+2025-12-01 10:50:01,227 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-46
+2025-12-01 10:50:01,257 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-130
+2025-12-01 10:50:01,257 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-1
+2025-12-01 10:50:01,257 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-130
+2025-12-01 10:50:01,257 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-1
+2025-12-01 10:50:01,257 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-212
+2025-12-01 10:50:01,257 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-212
+2025-12-01 10:50:01,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-64
+2025-12-01 10:50:01,287 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-64
+2025-12-01 10:50:01,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-31
+2025-12-01 10:50:01,287 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-31
+2025-12-01 10:50:01,303 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-49
+2025-12-01 10:50:01,303 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-49
+2025-12-01 10:50:01,335 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-6
+2025-12-01 10:50:01,335 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-6
+2025-12-01 10:50:01,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-77
+2025-12-01 10:50:01,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-191
+2025-12-01 10:50:01,383 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-77
+2025-12-01 10:50:01,383 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-191
+2025-12-01 10:50:01,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-224
+2025-12-01 10:50:01,383 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-224
+2025-12-01 10:50:01,399 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-111
+2025-12-01 10:50:01,399 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-111
+2025-12-01 10:50:01,415 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-190
+2025-12-01 10:50:01,415 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-190
+2025-12-01 10:50:01,415 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-149
+2025-12-01 10:50:01,415 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-149
+2025-12-01 10:50:01,446 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-53
+2025-12-01 10:50:01,446 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-53
+2025-12-01 10:50:01,482 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-47
+2025-12-01 10:50:01,482 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-132
+2025-12-01 10:50:01,482 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-47
+2025-12-01 10:50:01,482 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-132
+2025-12-01 10:50:01,492 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-2
+2025-12-01 10:50:01,492 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-2
+2025-12-01 10:50:01,507 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-73
+2025-12-01 10:50:01,507 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-73
+2025-12-01 10:50:01,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-30
+2025-12-01 10:50:01,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-39
+2025-12-01 10:50:01,526 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-30
+2025-12-01 10:50:01,526 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-39
+2025-12-01 10:50:01,571 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-118
+2025-12-01 10:50:01,571 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-118
+2025-12-01 10:50:01,571 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-237
+2025-12-01 10:50:01,571 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-237
+2025-12-01 10:50:01,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-239
+2025-12-01 10:50:01,589 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-239
+2025-12-01 10:50:01,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-178
+2025-12-01 10:50:01,589 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-178
+2025-12-01 10:50:01,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-232
+2025-12-01 10:50:01,589 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-232
+2025-12-01 10:50:01,652 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-211
+2025-12-01 10:50:01,652 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-211
+2025-12-01 10:50:01,687 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-35
+2025-12-01 10:50:01,687 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-35
+2025-12-01 10:50:01,713 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-92
+2025-12-01 10:50:01,713 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-92
+2025-12-01 10:50:01,728 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-41
+2025-12-01 10:50:01,728 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-41
+2025-12-01 10:50:01,730 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-42
+2025-12-01 10:50:01,730 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-42
+2025-12-01 10:50:01,745 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-24
+2025-12-01 10:50:01,745 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-172
+2025-12-01 10:50:01,745 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-24
+2025-12-01 10:50:01,745 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-172
+2025-12-01 10:50:01,761 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-226
+2025-12-01 10:50:01,761 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-226
+2025-12-01 10:50:01,807 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-97
+2025-12-01 10:50:01,807 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-97
+2025-12-01 10:50:01,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-174
+2025-12-01 10:50:01,823 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-174
+2025-12-01 10:50:01,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-18
+2025-12-01 10:50:01,823 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-18
+2025-12-01 10:50:01,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-122
+2025-12-01 10:50:01,823 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-122
+2025-12-01 10:50:01,887 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-157
+2025-12-01 10:50:01,887 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-157
+2025-12-01 10:50:01,907 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-22
+2025-12-01 10:50:01,907 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-22
+2025-12-01 10:50:01,918 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-95
+2025-12-01 10:50:01,918 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-95
+2025-12-01 10:50:01,950 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-125
+2025-12-01 10:50:01,950 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-125
+2025-12-01 10:50:01,981 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-156
+2025-12-01 10:50:01,981 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-156
+2025-12-01 10:50:01,981 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-4
+2025-12-01 10:50:01,981 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-4
+2025-12-01 10:50:02,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-185
+2025-12-01 10:50:02,000 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-185
+2025-12-01 10:50:02,004 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-204
+2025-12-01 10:50:02,004 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-204
+2025-12-01 10:50:02,005 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-106
+2025-12-01 10:50:02,005 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-106
+2025-12-01 10:50:02,036 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-85
+2025-12-01 10:50:02,036 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-85
+2025-12-01 10:50:02,040 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-214
+2025-12-01 10:50:02,040 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-214
+2025-12-01 10:50:02,076 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-246
+2025-12-01 10:50:02,076 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-246
+2025-12-01 10:50:02,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-217
+2025-12-01 10:50:02,105 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-217
+2025-12-01 10:50:02,136 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-117
+2025-12-01 10:50:02,136 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-117
+2025-12-01 10:50:02,136 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-34
+2025-12-01 10:50:02,136 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-34
+2025-12-01 10:50:02,158 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-54
+2025-12-01 10:50:02,158 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-54
+2025-12-01 10:50:02,235 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-163
+2025-12-01 10:50:02,235 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-163
+2025-12-01 10:50:02,235 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-8
+2025-12-01 10:50:02,235 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-8
+2025-12-01 10:50:02,235 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-100
+2025-12-01 10:50:02,235 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-100
+2025-12-01 10:50:02,251 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-145
+2025-12-01 10:50:02,251 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-145
+2025-12-01 10:50:02,283 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-176
+2025-12-01 10:50:02,283 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-176
+2025-12-01 10:50:02,315 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-75
+2025-12-01 10:50:02,315 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-75
+2025-12-01 10:50:02,315 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-193
+2025-12-01 10:50:02,315 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-193
+2025-12-01 10:50:02,350 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-20
+2025-12-01 10:50:02,350 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-20
+2025-12-01 10:50:02,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-177
+2025-12-01 10:50:02,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-210
+2025-12-01 10:50:02,367 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-210
+2025-12-01 10:50:02,383 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-177
+2025-12-01 10:50:02,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-188
+2025-12-01 10:50:02,383 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-188
+2025-12-01 10:50:02,399 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-78
+2025-12-01 10:50:02,399 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-78
+2025-12-01 10:50:02,399 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-37
+2025-12-01 10:50:02,399 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-37
+2025-12-01 10:50:02,502 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-112
+2025-12-01 10:50:02,502 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-91
+2025-12-01 10:50:02,502 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-112
+2025-12-01 10:50:02,502 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-91
+2025-12-01 10:50:02,502 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-209
+2025-12-01 10:50:02,502 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-209
+2025-12-01 10:50:02,549 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-167
+2025-12-01 10:50:02,549 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-167
+2025-12-01 10:50:02,565 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-151
+2025-12-01 10:50:02,565 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-151
+2025-12-01 10:50:02,573 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-150
+2025-12-01 10:50:02,573 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-150
+2025-12-01 10:50:02,597 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-139
+2025-12-01 10:50:02,597 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-139
+2025-12-01 10:50:02,609 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-43
+2025-12-01 10:50:02,609 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-43
+2025-12-01 10:50:02,625 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-40
+2025-12-01 10:50:02,625 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-40
+2025-12-01 10:50:02,675 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-199
+2025-12-01 10:50:02,675 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-199
+2025-12-01 10:50:02,715 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-179
+2025-12-01 10:50:02,715 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-179
+2025-12-01 10:50:02,715 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-243
+2025-12-01 10:50:02,715 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-243
+2025-12-01 10:50:02,777 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-152
+2025-12-01 10:50:02,777 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-152
+2025-12-01 10:50:02,814 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-230
+2025-12-01 10:50:02,814 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-229
+2025-12-01 10:50:02,814 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-229
+2025-12-01 10:50:02,814 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-230
+2025-12-01 10:50:02,821 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-146
+2025-12-01 10:50:02,821 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-146
+2025-12-01 10:50:02,871 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-203
+2025-12-01 10:50:02,871 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-203
+2025-12-01 10:50:02,893 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-123
+2025-12-01 10:50:02,893 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-123
+2025-12-01 10:50:02,902 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-171
+2025-12-01 10:50:02,902 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-171
+2025-12-01 10:50:02,918 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-144
+2025-12-01 10:50:02,918 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-144
+2025-12-01 10:50:03,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-187
+2025-12-01 10:50:03,000 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-187
+2025-12-01 10:50:03,011 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-120
+2025-12-01 10:50:03,011 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-120
+2025-12-01 10:50:03,090 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-222
+2025-12-01 10:50:03,090 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-222
+2025-12-01 10:50:03,155 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-11
+2025-12-01 10:50:03,155 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-11
+2025-12-01 10:50:03,185 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-96
+2025-12-01 10:50:03,185 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-96
+2025-12-01 10:50:03,212 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-135
+2025-12-01 10:50:03,212 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-135
+2025-12-01 10:50:03,278 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-67
+2025-12-01 10:50:03,278 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-67
+2025-12-01 10:50:03,293 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-160
+2025-12-01 10:50:03,293 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-160
+2025-12-01 10:50:03,389 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-244
+2025-12-01 10:50:03,389 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-244
+2025-12-01 10:50:03,441 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-205
+2025-12-01 10:50:03,441 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-205
+2025-12-01 10:50:03,466 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-87
+2025-12-01 10:50:03,466 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-87
+2025-12-01 10:50:03,481 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-27
+2025-12-01 10:50:03,481 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-27
+2025-12-01 10:50:03,679 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-207
+2025-12-01 10:50:03,679 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-207
+2025-12-01 10:50:03,742 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-44
+2025-12-01 10:50:03,742 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-44
+2025-12-01 10:50:03,782 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-103
+2025-12-01 10:50:03,782 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-103
+2025-12-01 10:50:03,842 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-68
+2025-12-01 10:50:03,842 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-68
+2025-12-01 10:50:03,886 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-128
+2025-12-01 10:50:03,886 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-128
+2025-12-01 10:50:03,962 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-56
+2025-12-01 10:50:03,962 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-56
+2025-12-01 10:50:03,995 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-16
+2025-12-01 10:50:03,996 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-16
+2025-12-01 10:50:04,077 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-116
+2025-12-01 10:50:04,077 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-116
+2025-12-01 10:50:04,146 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-127
+2025-12-01 10:50:04,146 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-127
+2025-12-01 10:50:04,203 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-28
+2025-12-01 10:50:04,203 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-28
+2025-12-01 10:50:04,249 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-12
+2025-12-01 10:50:04,249 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-12
+2025-12-01 10:50:04,363 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-180
+2025-12-01 10:50:04,363 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-180
+2025-12-01 10:50:04,411 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-98
+2025-12-01 10:50:04,411 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-98
+2025-12-01 10:50:04,612 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-155
+2025-12-01 10:50:04,612 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-155
+2025-12-01 10:50:04,698 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-136
+2025-12-01 10:50:04,698 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-136
+2025-12-01 10:50:04,851 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-143
+2025-12-01 10:50:04,851 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-143
+2025-12-01 10:50:04,942 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-225
+2025-12-01 10:50:04,942 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-225
+2025-12-01 10:50:05,021 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-183
+2025-12-01 10:50:05,021 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-183
+2025-12-01 10:50:05,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-107
+2025-12-01 10:50:05,104 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-107
+2025-12-01 10:50:05,271 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-184
+2025-12-01 10:50:05,271 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-184
+2025-12-01 10:50:05,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-218
+2025-12-01 10:50:05,444 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-218
+2025-12-01 10:50:05,518 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-200
+2025-12-01 10:50:05,518 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-200
+2025-12-01 10:50:05,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-110
+2025-12-01 10:50:05,589 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-110
+2025-12-01 10:50:05,742 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-164
+2025-12-01 10:50:05,742 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-164
+2025-12-01 10:50:05,895 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-196
+2025-12-01 10:50:05,895 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-196
+2025-12-01 10:50:05,978 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-45
+2025-12-01 10:50:05,978 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-45
+2025-12-01 10:50:06,262 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-168
+2025-12-01 10:50:06,262 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-168
+2025-12-01 10:50:06,361 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-240
+2025-12-01 10:50:06,361 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-240
+2025-12-01 10:50:06,394 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-249
+2025-12-01 10:50:06,394 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-249
+2025-12-01 10:50:06,478 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-121
+2025-12-01 10:50:06,478 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-121
+2025-12-01 10:50:06,541 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-76
+2025-12-01 10:50:06,541 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-76
+2025-12-01 10:50:06,596 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-159
+2025-12-01 10:50:06,596 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-159
+2025-12-01 10:50:06,651 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-238
+2025-12-01 10:50:06,651 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-238
+2025-12-01 10:50:06,749 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-173
+2025-12-01 10:50:06,749 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-173
+2025-12-01 10:50:06,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-102
+2025-12-01 10:50:06,790 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-102
+2025-12-01 10:50:06,853 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-201
+2025-12-01 10:50:06,853 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-201
+2025-12-01 10:50:06,971 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-234
+2025-12-01 10:50:06,971 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-234
+2025-12-01 10:50:06,992 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-90
+2025-12-01 10:50:06,992 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-90
+2025-12-01 10:50:07,068 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-231
+2025-12-01 10:50:07,068 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-231
+2025-12-01 10:50:07,115 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-9
+2025-12-01 10:50:07,115 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-9
+2025-12-01 10:50:07,179 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-206
+2025-12-01 10:50:07,179 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-206
+2025-12-01 10:50:07,262 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-50
+2025-12-01 10:50:07,270 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-50
+2025-12-01 10:50:07,348 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-242
+2025-12-01 10:50:07,348 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-242
+2025-12-01 10:50:07,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-115
+2025-12-01 10:50:07,422 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-115
+2025-12-01 10:50:07,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-71
+2025-12-01 10:50:07,526 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-71
+2025-12-01 10:50:07,728 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-228
+2025-12-01 10:50:07,728 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-228
+2025-12-01 10:50:07,901 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-219
+2025-12-01 10:50:07,901 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-219
+2025-12-01 10:50:07,978 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-192
+2025-12-01 10:50:07,978 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-192
+2025-12-01 10:50:08,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: TG_Load_250rps 1-227
+2025-12-01 10:50:08,104 INFO o.a.j.t.JMeterThread: Thread finished: TG_Load_250rps 1-227
+2025-12-01 10:50:08,105 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-12-01 10:50:08,105 INFO o.a.j.s.FileServer: Close: data/users.csv
+2025-12-01 10:50:08,106 INFO o.a.j.r.Summariser: summary +    396 in 00:00:08 =   48.9/s Avg:  2508 Min:   235 Max:  7921 Err:     0 (0.00%) Active: 0 Started: 250 Finished: 250
+2025-12-01 10:50:08,106 INFO o.a.j.r.Summariser: summary = 194594 in 00:15:08 =  214.4/s Avg:  1120 Min:   153 Max: 11398 Err:  1500 (0.77%)
+2025-12-01 10:50:08,106 INFO o.a.j.JMeter: Generating Dashboard
+2025-12-01 10:50:08,106 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2025-12-01 10:50:08,130 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-12-01 10:50:10,551 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-12-01 10:50:10,551 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-12-01 10:50:10,554 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-12-01 10:50:10,554 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-12-01 10:50:10,567 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-12-01 10:50:10,570 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-12-01 10:50:10,570 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-12-01 10:50:10,570 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-12-01 10:50:11,650 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-12-01 10:50:11,657 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-12-01 10:50:11,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-12-01 10:50:11,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-12-01 10:50:12,634 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-12-01 10:50:12,637 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 1362158 samples
+2025-12-01 10:50:12,637 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-12-01 10:50:12,637 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-12-01 10:50:12,637 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-12-01 10:50:12,637 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-12-01 10:50:12,638 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-12-01 10:50:12,638 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 2918910 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 583782 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 194594 samples
+2025-12-01 10:50:12,658 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 194594 samples produced in 4s 507 ms on channel 0
+2025-12-01 10:50:12,658 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-12-01 10:50:12,779 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-12-01 10:50:12,779 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-12-01 10:50:12,779 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-12-01 10:50:12,780 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-12-01 10:50:12,780 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\alexa\Documentos\AGI\desafio-agi-performance\results\load-html\statistics.json
+2025-12-01 10:50:12,816 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-12-01 10:50:12,818 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\alexa\Documentos\AGI\desafio-agi-performance\results\load-html
+2025-12-01 10:50:12,926 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\alexa\Documentos\AGI\desafio-agi-performance\results\load-html, creating folder structure
+2025-12-01 10:50:12,929 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\alexa\Documentos\AGI\desafio-agi-performance\results\load-html', got message: C:\Users\alexa\Documentos\AGI\desafio-agi-performance\results\load-html, found non empty folder with following content [C:\Users\alexa\Documentos\AGI\desafio-agi-performance\results\load-html\statistics.json], will be ignored
+2025-12-01 10:50:13,182 INFO o.a.j.JMeter: Dashboard generated

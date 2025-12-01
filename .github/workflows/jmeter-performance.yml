@@ -1,0 +1,51 @@
+name: JMeter Performance Tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  jmeter-performance:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Java and JMeter
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y openjdk-17-jre-headless wget
+
+          wget https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz
+          tar -xzf apache-jmeter-5.6.3.tgz
+
+          # Add JMeter to PATH
+          chmod +x apache-jmeter-5.6.3/bin/jmeter
+          echo "$PWD/apache-jmeter-5.6.3/bin" >> $GITHUB_PATH
+
+      - name: Create results directories
+        run: |
+          mkdir -p load-report
+          mkdir -p spike-report
+
+      - name: Run Load Test
+        run: |
+          jmeter -n -t load-test.jmx -l results-load.jtl -e -o load-report
+
+      - name: Run Spike Test
+        run: |
+          jmeter -n -t spike-test.jmx -l results-spike.jtl -e -o spike-report
+
+      - name: Upload JMeter reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: jmeter-reports
+          path: |
+            load-report
+            spike-report
+            results-load.jtl
+            results-spike.jtl

@@ -1,0 +1,6 @@
+fromPort,toPort,inputName,address,city,state,zipCode,cardType,creditCardNumber,creditCardMonth,creditCardYear,nameOnCard
+Boston,London,Alexandra Silva,Rua 1,São Paulo,SP,01001-000,Visa,4111111111111111,12,2026,Alexandra Silva
+Boston,Berlin,João Santos,Rua 2,Rio de Janeiro,RJ,20010-000,MasterCard,5555555555554444,11,2027,João Santos
+São Paulo,Rome,Maria Oliveira,Rua 3,Belo Horizonte,MG,30110-000,Visa,4111111111111122,10,2025,Maria Oliveira
+Paris,Buenos Aires,Carlos Lima,Rua 4,Curitiba,PR,80010-000,Amex,378282246310005,09,2026,Carlos Lima
+New York,Dublin,Ana Costa,Rua 5,Porto Alegre,RS,90010-000,Visa,4111111111111133,08,2028,Ana Costa
